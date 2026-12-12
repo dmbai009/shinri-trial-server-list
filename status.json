@@ -1,0 +1,4969 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T13:51:21.255Z",
+  "lastSuccessAt": "2026-12-12T13:51:12.986Z",
+  "configUpdatedAt": "2026-11-15T13:42:49+02:00",
+  "servers": {
+    "ru-1": {
+      "address": "185.71.66.223:28015",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:09.027Z",
+      "lastSuccessAt": "2026-12-10T02:36:08.257Z",
+      "data": {
+        "name": "Лобби #1",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 18,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "Dar_xie",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Flilkis",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "𑣲лисёнок :3",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ФУ УБЕРИТЕ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ZEFI",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Каспер | ZOV",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "меньше чем три",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Buld0zzzer",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "grushku",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "harp",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "стучу по ебалу ф9",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "yonaurrra",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Mevis",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": ".　⟢　𝙼𝙸𝙾 `` ˖𓍢",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "꒰ `` 𝓜𝘪𝘬𝘪 !¡",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "CHRIST",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "korty",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-11": {
+      "address": "185.71.66.87:28015",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:08.814Z",
+      "lastSuccessAt": "2026-11-25T22:46:10.750Z",
+      "data": {
+        "name": "Лобби #2",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 65,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "venomiyo",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "daisukenarotan",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "мутный тип",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "тр",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "_SacRebeL_",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Zeranix",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "i don't wanna play dota",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Kaply",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ebashu sol",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Cool_Man",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Di",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "blackhole72",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Sakiruy",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Господин Heart Attack",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "L1ght",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Буханка^^",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Anti-KontrRasBedka",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Lemon",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Reira",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Какой-то чел",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Akinyam",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "TW1NGSSS",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ExelLem",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "𝑎𝑙𝑒𝑛𝑘𝑎",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "пацюк431",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "lu7712978",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "дегрдантная",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "greengoo",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "minorikaiusers",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "anime psixxx228",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ильяйца",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Dark_Lord45",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Jan Klod Mamdral",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "CLOCKWORKFOOL",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "masu nifedov",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "𝓲𝓼𝓽𝓲𝓷𝓪",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "$$$",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Nikartal",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ℐ𝐬𝐨𝐦𝐮𝐫𝐮 ♡",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Гафний",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "огуречная ведьма",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Chara",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "_Enterpr1se_",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Serious Doom",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "sugarcoma",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "nopls",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "toyanyway",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Keyaаа",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "МЯВКА",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "incredible gassy",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kiwiman",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "dilucmegapro",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Musya 𖹭 ֶָ֢",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "celesxxxx",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Gore",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Пельмен стальной",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "yosha",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "silencekills",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Святой отец",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "даник озабоченны",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "пеупеу",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "fipaan.exe",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "bendpro228",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-2": {
+      "address": "185.71.66.223:28017",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:08.935Z",
+      "lastSuccessAt": "2026-12-10T02:36:08.377Z",
+      "data": {
+        "name": "Лобби #3",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 5,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "KitoriOri",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "AIIRO",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "hx7d8d",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "KEN",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Zefor",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-12": {
+      "address": "185.71.66.87:28016",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:08.979Z",
+      "lastSuccessAt": "2026-11-25T22:46:10.594Z",
+      "data": {
+        "name": "Лобби #4",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 7,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "Червякчок",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "hyillqa",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "AFK | •ZeroTwo✿ꦿ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "welder",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "xzfucx",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-3": {
+      "address": "185.71.66.223:28019",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:08.929Z",
+      "lastSuccessAt": "2026-12-10T02:36:08.401Z",
+      "data": {
+        "name": "Лобби #5",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 1,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "ru-13": {
+      "address": "185.71.66.87:28017",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:08.993Z",
+      "lastSuccessAt": "2026-11-25T22:46:10.769Z",
+      "data": {
+        "name": "Лобби #6",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 6,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "sohochiii",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "𑣲𝄞X҈i҈N҈a҈T҈R҈ ҈ᶻ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "zenchikj",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "tonica",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "shusaed",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "pain4ya",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-4": {
+      "address": "185.71.66.223:28021",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:09.014Z",
+      "lastSuccessAt": "2026-12-10T02:36:08.384Z",
+      "data": {
+        "name": "Лобби #7",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 2,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "♥♡♥ Seori ♥♡♥",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "DarkK",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-14": {
+      "address": "185.71.66.87:28018",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:08.694Z",
+      "lastSuccessAt": "2026-11-25T22:41:09.965Z",
+      "data": {
+        "name": "Лобби #8",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 13,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "настойка",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Leska Shy",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "zenchikj",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "misti",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "wesker kisser.",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ꉔꅐꆰ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "qwc",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "n2siasm",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "NOKURU",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "𝕂𝕦𝕣𝕚𝕓𝕠",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "мора админ 6769",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "mertviy v paris",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Gera",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-6": {
+      "address": "185.71.66.223:28023",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:09.003Z",
+      "lastSuccessAt": "2026-12-10T02:36:08.294Z",
+      "data": {
+        "name": "Лобби #9",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 1,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "Hellraiser",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-15": {
+      "address": "185.71.66.87:28019",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:09.040Z",
+      "lastSuccessAt": "2026-11-25T22:41:10.040Z",
+      "data": {
+        "name": "Лобби #10",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 17,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "kayomi",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "アギー",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "плунтa",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Шалущайඞ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Smk",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ImLeafLeafy",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Sus_Super_Jis",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Soska",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "HuiZnaet",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Sipgon",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "AlexandrAlex",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Fara Onix",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Goddish",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Kaita(krutoii777)",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "oyoi",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "vilson_vvv",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Dante",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-8": {
+      "address": "185.71.66.223:28098",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:10.811Z",
+      "lastSuccessAt": "2026-12-10T02:36:08.932Z",
+      "data": {
+        "name": "Лобби #11",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "ru-16": {
+      "address": "185.71.66.87:28020",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:10.929Z",
+      "lastSuccessAt": "2026-11-25T22:41:11.011Z",
+      "data": {
+        "name": "Лобби #12",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 10,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "MaverX",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "барабанщик",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kind.corp",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Konny Redras",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "гоблин копейщик",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Linked",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Лев Давыдыч",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Neko",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Арчер",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Katsuroki",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-9": {
+      "address": "185.71.66.223:28100",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:11.177Z",
+      "lastSuccessAt": "2026-12-10T02:36:09.105Z",
+      "data": {
+        "name": "Лобби #13",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 1,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "Deos",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-17": {
+      "address": "185.71.66.87:28021",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:11.283Z",
+      "lastSuccessAt": "2026-11-25T22:41:11.329Z",
+      "data": {
+        "name": "Лобби #14",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 1,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "Недо | Frost",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-10": {
+      "address": "185.71.66.223:28102",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:11.405Z",
+      "lastSuccessAt": "2026-12-10T02:36:09.128Z",
+      "data": {
+        "name": "Лобби #15",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 2,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "hoshii",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "teamilk",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-18": {
+      "address": "185.71.66.87:28022",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:11.330Z",
+      "lastSuccessAt": "2026-11-25T22:41:11.298Z",
+      "data": {
+        "name": "Лобби #16",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 1,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "minka",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-5": {
+      "address": "185.71.66.223:28022",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:11.367Z",
+      "lastSuccessAt": "2026-12-10T02:36:09.787Z",
+      "data": {
+        "name": "Лобби #17",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 2,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "Jora",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Doku",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-19": {
+      "address": "185.71.66.87:28023",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:11.322Z",
+      "lastSuccessAt": "2026-11-25T22:41:11.142Z",
+      "data": {
+        "name": "Лобби #18",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "ru-7": {
+      "address": "185.71.66.223:28024",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:11.270Z",
+      "lastSuccessAt": "2026-12-10T02:36:10.560Z",
+      "data": {
+        "name": "Лобби #19",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 3,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "=makaroshek=",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Erzmagier",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Фиалка",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-20": {
+      "address": "185.71.66.87:28024",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:11.411Z",
+      "lastSuccessAt": "2026-11-25T22:41:11.453Z",
+      "data": {
+        "name": "Лобби #20",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 8,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "Moize",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "=makaroshek=",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Зяблс",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Nightmayor15",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "usesseer666",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Kazuma Kiryu",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "dosi",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-21": {
+      "address": "186.246.32.31:28015",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:11.383Z",
+      "lastSuccessAt": "2026-12-12T13:51:11.383Z",
+      "data": {
+        "name": "Лобби #2",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 96,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "DEDA_KUREO",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "tiredemperor",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "MsiPr0klяt",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "UCTPE6uTEJlb#XAPJlAMOB",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kayomi",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "В ВАШЕМ ПК ОБНАРУЖЕНЫ ЖУКИ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "towariH",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "A.O.D",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "bendpro228",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Rigy",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Eleiser",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "seshka",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "(▽＠)♪♪♪",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "12",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "n2siasm",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Менделеев",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Sakond",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Хлеб_от_Хлебушка",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Mr.Bich",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "That was just a lie!",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "[ ⊹ ] metta #XD",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Lolideman",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Zeranix",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kulisae",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "RE: izithelo ze-cunnilingus",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "aghatagods",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "不知道☭",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "mokoko",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "y0shiik",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "rafik_11037",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "hime.raq1",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "БУБЛИК",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "FR3343V3R | apkaшa?",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Umbra",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "itachi_uchiha332",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Angel",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "mirystalli",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Boom :D",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "R-Flower.1",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "квадрат",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "zetsubоu",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Saint",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "bezmatka",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Katsuroki",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Hima",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "plaskeri",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Milka <Milkiway>",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Сосок",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Tw1xiee",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "CCG Goo9le1〈ZXC〉BRADOK",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Шрёдингер",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Ordinary",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Dark_Lord45",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "unlucky cyan",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "tachycardia",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "0wntry",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Joseph Stalin",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "соня",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "May",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Ricard",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Tsunami",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "FrYYzE",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "spīca virginis-DESU",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Musya ♡  ֶָ֢",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Kuku",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Jazzmun",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Shinji",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Senya",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "^_^",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Зорька",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Musaki",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Aichka",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Buld0zzzer",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "VAD",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "_kasand_",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Nyan Cat",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "юморист",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "catedra",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Gingrr",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "souleater",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "КУРЬЕЗЙОУ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Virusnyak",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Adik",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "akutoon",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "вагинатор",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ZarQ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "_Enterpr1se_",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Покорная сучка",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "MoriFran",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Pisok",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "НаследникСемьиГу",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "rol",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "WOLFMan",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "pearl√♥",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-22": {
+      "address": "186.246.32.31:28016",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:11.526Z",
+      "lastSuccessAt": "2026-12-12T13:51:11.526Z",
+      "data": {
+        "name": "Лобби #4",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 64,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "Rich19",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "r'te",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "дима2015",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Tvina",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Doctor_Rose",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Midistr",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "qqaki",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "palli",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "hlopyatammy",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "20082012viktoria",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Koraga2007",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Teyayate2222",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Dmitriy Terentev 27",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "AKHMAT|SHEF",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "дядя фёдор",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Vino",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "wibvjjhbeaa",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "MOLIK",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ifabsk",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Derser",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "zhe_zha",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Весь мир против п",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Harlequin",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "fragnol",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "梦",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "clumba42",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Snow Masaru",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Raffi",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Riya",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "subis ⚞^. .^⚟",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "кацкул",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Cr1t",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "линочкаа",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "hyillqa",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "hlotharlara",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "aliyaaliya201609",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "лапкер",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "лак",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "76561198698585923",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Zezermizer",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Chipsonchiki",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Ishua",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ELF",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "mc nagit",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "✡Kurelini165✡",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "pretty",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-23": {
+      "address": "186.246.32.31:28017",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:11.831Z",
+      "lastSuccessAt": "2026-12-12T13:51:11.831Z",
+      "data": {
+        "name": "Лобби #6",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 63,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "mimikokomi",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "def.insaed2000",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "+AFK+",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Ryuen?",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "✝Kofe•.",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Chara",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ЖечкаЦиганов",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "[MLT] vois_koler",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Black Lord",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "vediog710",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Sasisa",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Y1nz",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "fluffy",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kkasa",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "маэстро ака \"Grimm\"",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "sulani",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "тоьшет",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "yonaurrra",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "pid002z",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Tortik",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Kotik",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "stolarovaolga649",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "mericat1024",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Yuitsu",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ilas",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Akira...",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "BoombieJ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Sloki",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "MadDarkest",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Sh1zOid",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Lazy",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "БлицкригМейстер",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Reiknira",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Брошенька",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Hitka",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "horudap7resu",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "lo2mg",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "venneXD",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Евгеньевна",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Luxxchik",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Report",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "BlameMor",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "actrisa",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "nightmare",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Abarins Flous Sebastian",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "olegshutnik",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Letuch van Dark",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "3.14drilla",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "CAGNA",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Дариша",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "anizzora",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Shimeo",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "SFAC 105",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ФлафQi",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Maksik",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "NeonGread",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Mercus",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Tapok",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "windowavi",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ꀘꍏꀤꁴꍟꋪ",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-24": {
+      "address": "186.246.32.31:28018",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:11.970Z",
+      "lastSuccessAt": "2026-12-12T13:51:11.970Z",
+      "data": {
+        "name": "Лобби #8",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 55,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "nikoshenka",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "qwc",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "KarelQ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "eka.nax",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kokichi.omamamam",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "rapsodiya",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "вейzz",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "соня мяу69",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "чича китти",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "loovino",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "amykek",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "⚜sʜɪᴏ⚜",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Mrazota",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ОбезжиреныйМакан",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "меллстрой",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "amfentanyl",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Noki",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Miekk",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "l1anio",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "miyachan",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "guardian",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ʳⁱᵉˢᵉⁿ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Di",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "narokai",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "стеша набалдашни",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "хейбабоо",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "꒰ `` 𝓜𝘪𝘬𝘪 !¡",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "gusyapks",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "DIPER",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Актёр №1",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "✿Jαtαrσ Kєmυrí✿",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Sirisa",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "DanganronpaHolic",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Mint",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "˚ʚ мисорачян ɞ˚",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Peko",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Hope & Despair!",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "svinota",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "𝚋𝙾𝚋ᵃ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "vavneon",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ꉔꅐꆰ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Temz!",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Bo Sinn",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "бубуся",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "AKHMAT|грязнулька",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Kotjoonok",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "impo_10t",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "mhayng93yoo",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Fёdor",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Манки",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "makernik",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "vettka.",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "dysp",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-25": {
+      "address": "186.246.32.31:28019",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:12.206Z",
+      "lastSuccessAt": "2026-12-12T13:51:12.206Z",
+      "data": {
+        "name": "Лобби #10",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 73,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "umy",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Len",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "HISHI",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Хэри",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "crystal",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "krovavayaberezka",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "bodyn5rv",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "mio",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "DarKear",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Навоз 2000",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Blade of miquella",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Monto",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "flabebee",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Инвестор",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Haunt",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "leesuaaa",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "jayJelousy",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Чуркиз",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "8u8u8",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "persikTAZIK",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ЯЙЦА ХВОСТ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Life",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "saddestth",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "fotikrok",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "sаilеnw",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "WebShooter11001",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "XAWS",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Малая",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Наркоман",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kaktysvesk",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "btw",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kamihec",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Hin__",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "idkwhattowritehere",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "писунчик лютый",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "gademn",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ReyMi1eEe",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Лолихантер",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Daryanna",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "СЕРЕГА КИСКАДЕР",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Fight for dream 闘争夢",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "daрлеn..",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "mihailjogurt6",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "вио",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "diemozart.",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Bivesto",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "𝖥𝖮𝖱𝖤𝖬",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Velis1687",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "сопля",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "白蝴蝶",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "geragena",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Humba",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "owokoloho",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Dark",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Serka",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "krkkkr",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Solanine",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "MrRatant",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "oyecomóva",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "snailel",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ZH_D",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Caspian715",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kirigirijing",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "кема",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Лина",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "rotfor",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "AlwaysWannaDie",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "PsiHoTea",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "v0rtex",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Tsumug_i",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Мори.нян",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-26": {
+      "address": "186.246.32.31:28020",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:12.234Z",
+      "lastSuccessAt": "2026-12-12T13:51:12.234Z",
+      "data": {
+        "name": "Лобби #12",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 36,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "FicusLicker",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Mr_Flor",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "rikamils",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Onorma",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "S1F",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ʜʟʟɪᴇ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kular666",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "INoUE",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Elius",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ЛоттА .",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "кеви",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Guts",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "sanech",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ˢᵉˣʸ_FOJIN",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Gerzi",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "loshabranqq",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "macrotaoffc",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Lentepo",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Витя ПОдпиваZ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kikone437",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Желток",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "!Messiah",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "XЛЕБ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ϯαкιмαñα",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "psycho",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "˗ˏˋ 𝒦𝓊𝓀𝒾 ´ˎ˗",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Xavier_Rotom",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "дайми",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "MrPROPER",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "cheru56",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "AlexWhite",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "vac-BAN",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "настя солевая 2018",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Ms.Lolert",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-27": {
+      "address": "186.246.32.31:28021",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:12.311Z",
+      "lastSuccessAt": "2026-12-12T13:51:12.311Z",
+      "data": {
+        "name": "Лобби #14",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 49,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "oladudh",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "странность",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Метель",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "nek0t1c10",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "The Lord of Hongyuan Hong Lu",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "//𝐒𝟑𝐋𝟑𝐍",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "бурмолда",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "And Fall the February snow",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Gmd",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "merinn",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "MOKI",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ловинг",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "fromage",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "соя",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Asuka",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Mangoo",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Nuri",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "likvini",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "MARIONETTE",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "MrProper695",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "bananchik",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "NOTIF",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Cutik <3",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Neftida",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "evxsrr",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "caromiriam",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "стасlarp",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "мама жирухи123",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "тюльпан морозов",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "cherry0land",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "cherryk",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "babu",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "goyouCHAN",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "БАБАЙКА",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "MiGr4in",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Graves",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Елбан",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "QWERX",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "pikmi",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Ohrabat",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "крыс ЕМЪ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Кепочка!",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "uzbekkiller666",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "felimonya",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "PizduLizhu_schastlivoZhivu",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Thorgoos",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "лайн",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "lenichan092",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-28": {
+      "address": "186.246.32.31:28022",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:12.123Z",
+      "lastSuccessAt": "2026-12-12T13:51:12.123Z",
+      "data": {
+        "name": "Лобби #16",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 48,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "Yashcapone",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "firefly",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "M1nyucha AK-47",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "d99med",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Amethyst The Ball",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Barsek",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Master_Togami",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Svayak1",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "обсидиан",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "поняL?",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Sadosha.com",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "urpadd",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "canifolka",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Kоkichi Оma",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ЧВК DAYN",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "✔︎Cactus61☦ ☭",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "umeko",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "zhirni minos",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "лэра босс",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Youngmi",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "markov.andrew",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "MONOKUMA",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "UnUmue",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "NORi",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "esus",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "murcell",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Gos/`Loftics",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Мудрец из Шанхая",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "terkakaterka",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "aerjsgk",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Azeko",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kenly",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Yoshi",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "siskiplay36",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "juriybravlenkov09",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "nokori",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "MihOnya000",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Kisame",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Floor11",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "andrej20",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "SHAWTY",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Puppy.",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "NeAvelis",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Axwin",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Åmąrä",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "drkkin",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-29": {
+      "address": "186.246.32.31:28023",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:12.336Z",
+      "lastSuccessAt": "2026-12-12T13:51:12.336Z",
+      "data": {
+        "name": "Лобби #18",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 9,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "ego1sᴛ нᴀᴦμ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ᴀʍʍиᴀᴋ.",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "eerie calm",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Merz4vka13",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kazzin",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "AriDayn",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "nostolka",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "!!Narkosha",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "ru-30": {
+      "address": "186.246.32.31:28024",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:12.255Z",
+      "lastSuccessAt": "2026-12-12T13:51:12.255Z",
+      "data": {
+        "name": "Лобби #20",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 14,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "Chenk",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "xreyn",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "rench",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Serfik",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "tay towa",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "MagpieVR",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "y6iл_Бa6ку",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kaban",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Ak1ro",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Кетчук",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Immaris_ari",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Continua Mortem",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "global-1": {
+      "address": "203.23.179.220:27015",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:11.867Z",
+      "lastSuccessAt": "2026-12-12T13:51:11.867Z",
+      "data": {
+        "name": "Lobby #1",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 72,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "Zeraoker",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "WILL",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "nnw2",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "audreyregan1213",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "breadstick",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "rui",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "KilliWiGGle",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "raintier",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "vr_bababuoy",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "7so",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "PrxttyCxrpse",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "rifix148",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "mey",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Val",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Lilianne.",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Arimii",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Nyx",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "oliwiaujma00",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kita",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "DomsAnim",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "michi",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "zacharynight9",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Zulu",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "lilwizerd",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Rem23",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kelthegreat09",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "suzy_dreadful",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "noctrisasmr",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Guy from Big Walk",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Timama",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "TehTwilight",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "LilligantListener",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "affection",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "MapleEllie",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "hajimes_numberonefan",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "MattyCash",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Triple T farmador de aura",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "fuck you",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Blorfulogleebus",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "侯孝",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Yuki :3",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "mikan tsumiki",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "sky",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "dariandefalco",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "mitsurikanrojilovers1",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "AvoidGone",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Florence The Vampiric Fairy",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "rivennear",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Strangerpro457",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ALLEMONIC",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Dylan",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "EllersLurt",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Love Lab Tech",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Krils_pq",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Kaiti",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Morphi",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Mish",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Porkoil_Cake",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "punniebug",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Koyomi",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ash",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "SNIPEwithBLADES",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Average",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Glitch",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Bread",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "EverythingEldritch",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "FleetingMoments",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "global-2": {
+      "address": "203.23.179.220:27016",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:11.884Z",
+      "lastSuccessAt": "2026-12-12T13:51:11.884Z",
+      "data": {
+        "name": "Lobby #2",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 49,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "logicxzers",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "h3arts4st3rs",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Ommetaphobia",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "an1rxia",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "NerdyNu",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "felixisancat",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Namifui",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Hakuna_Matata873",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "cirkul",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Tyvoltly",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "naharasubon",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Yuki",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "TheLustRing",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "oumangel",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kano",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Teruteru",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "petalzies",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "NicoNicoEeee",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Geziniyorum",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Kuya",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Sayume",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "karichickenbutt",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "bird",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kity",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "RazzleDazzler",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "johnedwardcarino",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "delid47",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Nagito Komaeda",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "FloraFey",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Snabulock",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "MohSA",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "The Narrator",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "hypotheticallyjas",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "pizzaboy1608",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "agotiandromeda310",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Mew",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "FentPrincess",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Júlia",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Jeanne D'arc",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "kickachild.png",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "TMNTFan44",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Heal Slut",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "single celled organism",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "DEXYREZ",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "global-3": {
+      "address": "203.23.179.220:27017",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:12.089Z",
+      "lastSuccessAt": "2026-12-12T13:51:12.089Z",
+      "data": {
+        "name": "Lobby #3",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 8,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "puppas",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "chilucceo",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "JustRandom",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Owler",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "trixx ★ ⊬ ဗ",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "azaz09ash55",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Camelliqa",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "jmanyang172011",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "global-4": {
+      "address": "203.23.179.220:27018",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:12.110Z",
+      "lastSuccessAt": "2026-12-12T13:51:12.110Z",
+      "data": {
+        "name": "Lobby #4",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "global-5": {
+      "address": "203.23.179.220:27019",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:12.121Z",
+      "lastSuccessAt": "2026-12-12T13:51:12.121Z",
+      "data": {
+        "name": "Lobby #5",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 8,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "Akivii",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "𐔌՞. .՞𐦯",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Nanami",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "ashe",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "The Nether Prince",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "Shinoyogan",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "global-6": {
+      "address": "203.23.179.227:27036",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:12.611Z",
+      "lastSuccessAt": "2026-12-12T13:51:12.611Z",
+      "data": {
+        "name": "Lobby #6",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "global-7": {
+      "address": "203.23.179.227:27037",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:12.810Z",
+      "lastSuccessAt": "2026-12-12T13:51:12.810Z",
+      "data": {
+        "name": "Lobby #7",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "global-8": {
+      "address": "203.23.179.227:27038",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:12.785Z",
+      "lastSuccessAt": "2026-12-12T13:51:12.785Z",
+      "data": {
+        "name": "Lobby #8",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 1,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "PirateWolf",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "global-9": {
+      "address": "203.23.179.227:27039",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:12.966Z",
+      "lastSuccessAt": "2026-12-12T13:51:12.966Z",
+      "data": {
+        "name": "Lobby #9",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "global-10": {
+      "address": "203.23.179.227:27040",
+      "queryPort": null,
+      "status": "online",
+      "checkedAt": "2026-12-12T13:51:12.986Z",
+      "lastSuccessAt": "2026-12-12T13:51:12.986Z",
+      "data": {
+        "name": "Lobby #10 | Start Here",
+        "map": "shinri_lobby_202611171",
+        "numplayers": 2,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "Joker",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "стридор",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "media-1": {
+      "address": "185.71.66.223:28128",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:14.597Z",
+      "lastSuccessAt": "2026-12-10T03:06:12.567Z",
+      "data": {
+        "name": "ST - Media 1",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "media-2": {
+      "address": "185.71.66.223:28129",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:14.556Z",
+      "lastSuccessAt": "2026-12-10T03:06:12.594Z",
+      "data": {
+        "name": "ST - Media 2",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "media-3": {
+      "address": "185.71.66.223:28130",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:14.632Z",
+      "lastSuccessAt": "2026-12-10T03:06:12.761Z",
+      "data": {
+        "name": "ST - Media 3",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "media-4": {
+      "address": "185.71.66.223:28131",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:14.681Z",
+      "lastSuccessAt": "2026-12-10T03:06:12.746Z",
+      "data": {
+        "name": "ST - Media 4",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "media-5": {
+      "address": "185.71.66.223:28132",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:14.671Z",
+      "lastSuccessAt": "2026-12-10T03:06:12.752Z",
+      "data": {
+        "name": "ST - Media 5",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "media-6": {
+      "address": "185.71.66.223:28133",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:14.762Z",
+      "lastSuccessAt": "2026-12-10T03:06:12.870Z",
+      "data": {
+        "name": "ST - Media 6",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "media-7": {
+      "address": "185.71.66.223:28134",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:14.925Z",
+      "lastSuccessAt": "2026-12-10T03:06:13.097Z",
+      "data": {
+        "name": "ST - Media 7",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "media-8": {
+      "address": "185.71.66.223:28135",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:14.944Z",
+      "lastSuccessAt": "2026-12-10T03:06:13.029Z",
+      "data": {
+        "name": "ST - Media 8",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "media-9": {
+      "address": "185.71.66.223:28136",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:15.113Z",
+      "lastSuccessAt": "2026-12-10T03:06:13.085Z",
+      "data": {
+        "name": "ST - Media 9",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "media-10": {
+      "address": "185.71.66.223:28137",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:15.132Z",
+      "lastSuccessAt": "2026-12-10T03:06:13.219Z",
+      "data": {
+        "name": "ST - Media 10",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-1": {
+      "address": "185.71.66.223:28045",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:16.707Z",
+      "lastSuccessAt": "2026-12-10T00:36:14.152Z",
+      "data": {
+        "name": "ST - Игровой 1",
+        "map": "gm_residentevil_spencermansion",
+        "numplayers": 2,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "♥Milk Cherryy♥",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "story-2": {
+      "address": "185.71.66.223:28046",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:16.811Z",
+      "lastSuccessAt": "2026-12-10T00:31:14.122Z",
+      "data": {
+        "name": "ST - Игровой 2",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-3": {
+      "address": "185.71.66.223:28047",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:16.890Z",
+      "lastSuccessAt": "2026-12-10T00:31:14.283Z",
+      "data": {
+        "name": "ST - Игровой 3",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-4": {
+      "address": "185.71.66.223:28048",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:16.899Z",
+      "lastSuccessAt": "2026-12-10T00:31:14.263Z",
+      "data": {
+        "name": "ST - Игровой 4",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-5": {
+      "address": "185.71.66.223:28049",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:16.896Z",
+      "lastSuccessAt": "2026-12-10T00:31:14.423Z",
+      "data": {
+        "name": "ST - Игровой 5",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-6": {
+      "address": "185.71.66.223:28050",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:16.986Z",
+      "lastSuccessAt": "2026-12-10T00:31:14.534Z",
+      "data": {
+        "name": "ST - Игровой 6",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-7": {
+      "address": "185.71.66.223:28051",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:17.064Z",
+      "lastSuccessAt": "2026-12-10T00:31:14.700Z",
+      "data": {
+        "name": "ST - Игровой 7",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-8": {
+      "address": "185.71.66.223:28052",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:17.094Z",
+      "lastSuccessAt": "2026-12-10T00:31:14.576Z",
+      "data": {
+        "name": "ST - Игровой 8",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-9": {
+      "address": "185.71.66.223:28053",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:17.247Z",
+      "lastSuccessAt": "2026-12-10T00:31:14.639Z",
+      "data": {
+        "name": "ST - Игровой 9",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-10": {
+      "address": "185.71.66.223:28054",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:17.262Z",
+      "lastSuccessAt": "2026-12-10T00:31:14.906Z",
+      "data": {
+        "name": "ST - Игровой 10",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-11": {
+      "address": "185.71.66.223:28143",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:18.823Z",
+      "lastSuccessAt": "2026-12-10T00:31:15.058Z",
+      "data": {
+        "name": "ST - Игровой 11",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-12": {
+      "address": "185.71.66.223:28144",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:18.958Z",
+      "lastSuccessAt": "2026-12-10T00:41:16.657Z",
+      "data": {
+        "name": "ST - Игровой 12",
+        "map": "gm_unionchem_beta1",
+        "numplayers": 2,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "maladesov",
+            "score": 0,
+            "time": 0
+          },
+          {
+            "name": "колося",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "story-13": {
+      "address": "185.71.66.223:28145",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:19.137Z",
+      "lastSuccessAt": "2026-12-10T00:31:15.282Z",
+      "data": {
+        "name": "ST - Игровой 13",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-14": {
+      "address": "185.71.66.223:28146",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:19.088Z",
+      "lastSuccessAt": "2026-12-10T00:31:15.335Z",
+      "data": {
+        "name": "ST - Игровой 14",
+        "map": "rp_lostcity_v3_tyreesse",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-15": {
+      "address": "185.71.66.223:28147",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:19.118Z",
+      "lastSuccessAt": "2026-12-10T00:31:15.470Z",
+      "data": {
+        "name": "ST - Игровой 15",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-16": {
+      "address": "185.71.66.223:28115",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:19.174Z",
+      "lastSuccessAt": "2026-12-10T00:31:15.373Z",
+      "data": {
+        "name": "ST - Игровой 16",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-17": {
+      "address": "185.71.66.223:28116",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:19.256Z",
+      "lastSuccessAt": "2026-12-10T00:31:15.486Z",
+      "data": {
+        "name": "ST - Игровой 17",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-18": {
+      "address": "185.71.66.223:28117",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:19.256Z",
+      "lastSuccessAt": "2026-12-10T00:31:15.761Z",
+      "data": {
+        "name": "ST - Игровой 18",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-19": {
+      "address": "185.71.66.223:28118",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:19.397Z",
+      "lastSuccessAt": "2026-12-10T00:31:15.951Z",
+      "data": {
+        "name": "ST - Игровой 19",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-20": {
+      "address": "185.71.66.223:28119",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:19.390Z",
+      "lastSuccessAt": "2026-12-05T12:11:19.789Z",
+      "data": {
+        "name": "ST - Игровой 20",
+        "map": "rp_chernozemsk-2_snow",
+        "numplayers": 1,
+        "maxplayers": 100,
+        "password": false,
+        "players": [
+          {
+            "name": "Calypso",
+            "score": 0,
+            "time": 0
+          }
+        ]
+      }
+    },
+    "story-21": {
+      "address": "185.71.66.223:28120",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:20.940Z",
+      "lastSuccessAt": "2026-12-10T00:31:16.100Z",
+      "data": {
+        "name": "ST - Игровой 21",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-22": {
+      "address": "185.71.66.223:28121",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:21.075Z",
+      "lastSuccessAt": "2026-12-10T00:31:15.844Z",
+      "data": {
+        "name": "ST - Игровой 22",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-23": {
+      "address": "185.71.66.223:28122",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:21.225Z",
+      "lastSuccessAt": "2026-12-10T00:31:15.990Z",
+      "data": {
+        "name": "ST - Игровой 23",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    },
+    "story-25": {
+      "address": "185.71.66.223:28124",
+      "queryPort": null,
+      "status": "unreachable",
+      "checkedAt": "2026-12-12T13:51:21.255Z",
+      "lastSuccessAt": "2026-12-10T00:31:16.053Z",
+      "data": {
+        "name": "ST - Игровой 25",
+        "map": "shinri_academy_202611171",
+        "numplayers": 0,
+        "maxplayers": 100,
+        "password": false,
+        "players": null
+      }
+    }
+  },
+  "collection": {
+    "startedAt": "2026-12-12T13:51:06.256Z",
+    "durationMs": 14999,
+    "successful": 20,
+    "failed": 54,
+    "previousGeneratedAt": "2026-12-12T13:46:22.369Z",
+    "gapSeconds": 299,
+    "changedServers": 14,
+    "changedPlayerCounts": 13,
+    "changedPlayerLists": 14,
+    "contentHash": "df8263d04fde5ab795163881bbb5a3c594b4f869b80ceabc7a9d342a0a0ba54b",
+    "runUrl": "https://github.com/dmbai009/shinri-trial-server-list/actions/runs/48981976095",
+    "trigger": "workflow_dispatch",
+    "revision": "17beb63d667ecb7bf72bb470bc270f7deb0b0bef"
+  }
+}
